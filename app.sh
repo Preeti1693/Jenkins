@@ -1,0 +1,6 @@
+#!/bin/bash
+echo "Build started at: $(date)"
+echo "Hello from Jenkins CI Pipeline"
+hostname
+uptime
+
